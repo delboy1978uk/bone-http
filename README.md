@@ -26,5 +26,5 @@ This package comes with two middleware classes for representing HAL links for an
 For a single entity, you can use the `Bone\Http\Middleware\HalEntity`, and for an array you can use the
 `Bone\Http\Middleware\HalCollection`. 
 #### adding your own middlware to a package
-If your package class implements `Bone\Http\MiddlewareRegistrationInterface` you can return an array of middlewares 
+If your package class implements `Bone\Contrtacts\Http\MiddlewareRegistrationInterface` you can return an array of middlewares 
 and it will be added by the Bone Application to the container
